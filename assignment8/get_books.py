@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 
 
-
+# Task 3: Extract book data
 options = webdriver.ChromeOptions()
 options.add_argument('--headless')
 
@@ -53,7 +53,7 @@ df = pd.DataFrame(results)
 
 print(df)
 
-
+# Task 4: Write out the data to CSV and JSON
 folder = Path(__file__).resolve().parent
 
 df.to_csv(folder / 'get_books.csv', index=False)
