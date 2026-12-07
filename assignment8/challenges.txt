@@ -1,0 +1,4 @@
+A challenge I faced during this assignment was setting up my environment 
+and getting to the correct directory in the terminal. I had received an error because I 
+wasn't inside my Git respository. I fixed this by going to the correct folder
+and activating my virtual environment.

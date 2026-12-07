@@ -1,0 +1,3 @@
+1) Wikipedia restricts crawling in many sections, including /w/, /api/, /trap/. It restricts discussion pages, deletion requests, and administrative pages.
+2) Yes, Wikipedia has different rules dor different usser agents. MJ12bot and wget are prohibited from crawling the website
+3) The purpose of robots.txt is to tell automated crawlers which parts of a website they should and shouldn't access. This helps prevent overloading serves and allows developers to collect data and respect the website owner's restrictions.
